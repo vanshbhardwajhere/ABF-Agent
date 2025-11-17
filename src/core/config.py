@@ -1,0 +1,1 @@
+LLM_MODEL = "models/gemini-2.5-flash-lite"

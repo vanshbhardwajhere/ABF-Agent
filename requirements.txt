@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+networkx
+matplotlib
+joblib
+spacy
+tqdm
+python-dotenv
+pytest
