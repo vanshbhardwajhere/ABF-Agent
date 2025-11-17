@@ -110,7 +110,7 @@ abf-agent/
 
 ### 1️⃣ Clone Repo
 ```
-git clone https://github.com/yourusername/abf-agent
+git clone https://github.com/vanshbhardwajhere/ABF-Agent
 cd abf-agent
 ```
 
@@ -129,17 +129,6 @@ USE_LLM=true
 ```
 python src/run_demo.py
 ```
-
----
-
-## 🧪 Example
-Generated output includes:
-
-### ✔ Executive Summary  
-### ✔ ML risk table  
-### ✔ LLM red-flag detection  
-### ✔ Visual conversation graph  
-
 ---
 
 ## 🛠️ Tech Stack
